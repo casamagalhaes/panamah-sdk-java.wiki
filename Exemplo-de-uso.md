@@ -32,4 +32,18 @@ para ativar um profile num settings.xml e assim conseguir resolver as dependênc
 ## Projetos de exemplo
 
 [Aqui](https://github.com/casamagalhaes/panamah-sdk-samples)
+
+## Configuração inicial
+
+Para fazer uso do PanamahStream você precisa de uma instância válida do PanamahConfig.
+
+Nesta instância deverá constar valores válidos para os seguintes parâmetros:
+
+### env
+### endereço do serviço
+### id do assinante
+### token de autorização
+### caminho base
+### chave
+
  
