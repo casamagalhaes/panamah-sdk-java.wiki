@@ -30,4 +30,6 @@ para ativar um profile num settings.xml e assim conseguir resolver as dependênc
 ![https://imgur.com/8vwdoof](https://imgur.com/8vwdoof)
 
 ## Projetos de exemplo
+
+[Aqui](https://github.com/casamagalhaes/panamah-sdk-samples)
  
