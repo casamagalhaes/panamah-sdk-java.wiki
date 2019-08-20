@@ -12,12 +12,12 @@ plugins {
 repositories {
     jcenter()
     maven {
-        url  "https://casamagalhaes.bintray.com/panamah-sdk-java"
+        url  "https://dl.bintray.com/casamagalhaes/panamah-java-sdk"
     }
 }
 
 dependencies {
-    implementation 'br.com.casamagalhaes.panamah.sdk:panamah-sdk:0.1.0'
+    implementation 'br.com.casamagalhaes.panamah.sdk:panamah-sdk:2.0.0'
     testImplementation 'junit:junit:4.12'
 }
 ```
